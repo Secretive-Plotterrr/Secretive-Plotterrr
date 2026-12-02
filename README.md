@@ -43,16 +43,10 @@ I like turning ideas into functional projects, solving real-world problems throu
 
 # 📊 GitHub Stats:
 
-![](https://github-readme-stats.vercel.app/api?username=Secretive-Plotterrr&theme=dark&hide_border=false&include_all_commits=true&count_private=true&show_icons=true)
-
-## 🧠 Most Used Languages:
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Secretive-Plotterrr&theme=dark&hide_border=false&layout=compact&langs_count=8)
-
-## 🔥 GitHub Streak:
-
 ![](https://streak-stats.demolab.com/?user=Secretive-Plotterrr&theme=dark&hide_border=false)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Secretive-Plotterrr&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
 
-![Profile Views](https://komarev.com/ghpvc/?username=Secretive-Plotterrr&color=blueviolet&style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=Secretive-Plotterrr&color=blueviolet)
