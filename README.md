@@ -49,7 +49,7 @@ I like turning ideas into functional projects, solving real-world problems throu
 
 # 🧠 Most Used Languages:
 
-[![Vercel](https://img.shields.io/badge/Vercel-000000.svg?logo=vercel&logoColor=white)](https://vercel.com/ricos-projects-ee06cbac)
+![](https://YOUR-VERCEL-DEPLOYMENT.vercel.app/api/top-langs/?username=Secretive-Plotterrr&theme=dark&hide_border=false&layout=compact&langs_count=8)
 
 ---
 
