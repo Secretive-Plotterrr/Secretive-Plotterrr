@@ -30,8 +30,8 @@ I like turning ideas into functional projects, solving real-world problems throu
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-%2331A8FF.svg?style=for-the-badge&logo=Adobe%20Photoshop&logoColor=white)
-![CapCut](https://img.shields.io/badge/CapCut-%23000000.svg?style=for-the-badge&logo=capcut&logoColor=white)
+![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+![CapCut](https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white)
 
 # 🚀 Featured Projects:
 
@@ -43,12 +43,16 @@ I like turning ideas into functional projects, solving real-world problems throu
 
 # 📊 GitHub Stats:
 
-![](https://github-readme-stats.vercel.app/api?username=Secretive-Plotterrr&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
+![](https://github-readme-stats.vercel.app/api?username=Secretive-Plotterrr&theme=dark&hide_border=false&include_all_commits=true&count_private=true&show_icons=true)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Secretive-Plotterrr&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## 🧠 Most Used Languages:
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Secretive-Plotterrr&theme=dark&hide_border=false&layout=compact&langs_count=8)
+
+## 🔥 GitHub Streak:
 
 ![](https://streak-stats.demolab.com/?user=Secretive-Plotterrr&theme=dark&hide_border=false)
 
 ---
 
-![Profile Views](https://komarev.com/ghpvc/?username=Secretive-Plotterrr&color=blueviolet)
+![Profile Views](https://komarev.com/ghpvc/?username=Secretive-Plotterrr&color=blueviolet&style=flat-square)
