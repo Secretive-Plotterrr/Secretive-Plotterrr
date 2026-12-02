@@ -47,6 +47,10 @@ I like turning ideas into functional projects, solving real-world problems throu
 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Secretive-Plotterrr&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+# 🧠 Most Used Languages:
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Secretive-Plotterrr&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact&langs_count=8)
+
 ---
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Secretive-Plotterrr&color=blueviolet)
