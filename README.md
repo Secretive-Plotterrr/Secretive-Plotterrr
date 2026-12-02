@@ -3,15 +3,15 @@
 
 I'm a Computer Science student and developer with an interest in frontend and full-stack development. I enjoy building modern, responsive, and user-friendly applications using React, JavaScript, and other web technologies.
 
-I like turning ideas into functional projects, solving real-world problems through code, and continuously improving my development skills.
+I like turning ideas into functional projects, solving real-world problems through code, and exploring creative solutions through both development and design.
 
 ## 🌐 Socials:
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717.svg?logo=github&logoColor=white)](https://github.com/Secretive-Plotterrr)
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](YOUR_FACEBOOK_LINK)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](YOUR_INSTAGRAM_LINK)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](YOUR_LINKEDIN_LINK)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/SecretivePlotterrrr)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/secretive_plotterrr/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rico-villamin-51072233b/)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ricovillamin75@gmail.com)
 
 # 💻 Tech Stack:
 
@@ -30,13 +30,16 @@ I like turning ideas into functional projects, solving real-world problems throu
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-%2331A8FF.svg?style=for-the-badge&logo=Adobe%20Photoshop&logoColor=white)
+![CapCut](https://img.shields.io/badge/CapCut-%23000000.svg?style=for-the-badge&logo=capcut&logoColor=white)
 
 # 🚀 Featured Projects:
 
 - **MCEvent** – A React-based event and activity management system for Mabini Colleges.
 - **KnowYou** – A survey application featuring assessment results and an AI-powered chatbot.
-- **Portfolio Website** – A personal portfolio showcasing my development skills and projects.
-- **PL-EasyDocs** – A document management project.
+- **JurisonShop** – An e-commerce web application.
+- **Montiville App** – A web application featuring an interactive map and location-based functionality.
+- **Portfolio Website** – A personal portfolio showcasing my development and design skills.
 
 # 📊 GitHub Stats:
 
