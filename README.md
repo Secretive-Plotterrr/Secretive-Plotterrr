@@ -1,82 +1,51 @@
 
-# Hi, I'm Rico Villamin! 👋
+# 💫 About Me:
 
-### 💻 Computer Science Student | Frontend & Backend Developer | UI/UX Enthusiast
+I'm a Computer Science student and developer with an interest in frontend and full-stack development. I enjoy building modern, responsive, and user-friendly applications using React, JavaScript, and other web technologies.
 
-I'm a Computer Science student at Mabini Colleges, passionate about building modern, responsive, and user-friendly web applications.
+I like turning ideas into functional projects, solving real-world problems through code, and continuously improving my development skills.
 
-I enjoy turning ideas into functional applications, exploring new technologies, and solving real-world problems through code.
+## 🌐 Socials:
 
-- 🔭 Currently working on web development projects
-- 🌱 Continuously learning React.js, JavaScript, and full-stack development
-- 💡 Interested in Web Development, UI/UX Design, and Software Engineering
-- 🎯 Goal: To become a professional Full-Stack Developer
+[![GitHub](https://img.shields.io/badge/GitHub-181717.svg?logo=github&logoColor=white)](https://github.com/Secretive-Plotterrr)
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](YOUR_FACEBOOK_LINK)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](YOUR_INSTAGRAM_LINK)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](YOUR_LINKEDIN_LINK)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
----
+# 💻 Tech Stack:
 
-### 🌐 Connect With Me
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 
-<p align="left">
-  <a href="https://github.com/Secretive-Plotterrr">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://www.facebook.com/">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
-  </a>
-</p>
+# 🚀 Featured Projects:
 
----
+- **MCEvent** – A React-based event and activity management system for Mabini Colleges.
+- **KnowYou** – A survey application featuring assessment results and an AI-powered chatbot.
+- **Portfolio Website** – A personal portfolio showcasing my development skills and projects.
+- **PL-EasyDocs** – A document management project.
 
-### 🛠️ Tech Stack
+# 📊 GitHub Stats:
 
-**Frontend Development**
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
-</p>
+![](https://github-readme-stats.vercel.app/api?username=Secretive-Plotterrr&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
 
-**Backend Development & Database**
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,supabase,mysql,java" />
-</p>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Secretive-Plotterrr&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-**Tools & Design**
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,canva,vercel" />
-</p>
-
----
-
-### 🚀 Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| **MCEvent** | Event and activity management system for Mabini Colleges. | React, Supabase |
-| **KnowYou** | Survey application with assessment results and AI-powered chatbot integration. | React, Express, Supabase |
-| **PL-EasyDocs** | Document management project. | Web Technologies |
-| **Portfolio Website** | Personal portfolio showcasing my skills and development projects. | React, CSS |
+![](https://streak-stats.demolab.com/?user=Secretive-Plotterrr&theme=dark&hide_border=false)
 
 ---
 
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Secretive-Plotterrr&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Secretive-Plotterrr&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-### 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Secretive-Plotterrr&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-<p align="center">
-  <i>"Building ideas into reality, one line of code at a time."</i>
-</p>
+![Profile Views](https://komarev.com/ghpvc/?username=Secretive-Plotterrr&color=blueviolet)
